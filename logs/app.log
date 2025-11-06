@@ -1,0 +1,122 @@
+2025-11-02 23:18:07,257 [WARNING]  * Debugger is active!
+2025-11-02 23:18:07,263 [INFO]  * Debugger PIN: 647-333-060
+2025-11-02 23:19:09,273 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-02 23:19:09,274 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-02 23:19:09,276 [INFO]  * Restarting with stat
+2025-11-02 23:19:10,280 [WARNING]  * Debugger is active!
+2025-11-02 23:19:10,286 [INFO]  * Debugger PIN: 647-333-060
+2025-11-02 23:19:16,510 [INFO] 127.0.0.1 - - [02/Nov/2025 23:19:16] "GET /characters HTTP/1.1" 200 -
+2025-11-02 23:19:41,635 [INFO] Updated character id=2 with {'city': 'Madrid'}
+2025-11-02 23:19:41,638 [INFO] 127.0.0.1 - - [02/Nov/2025 23:19:41] "PUT /characters/2 HTTP/1.1" 200 -
+2025-11-02 23:20:28,685 [WARNING] Delete failed. id=999 not found
+2025-11-02 23:20:28,685 [INFO] 127.0.0.1 - - [02/Nov/2025 23:20:28] "[33mDELETE /characters/999 HTTP/1.1[0m" 404 -
+2025-11-03 00:31:14,298 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-03 00:31:14,298 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-03 00:31:14,301 [INFO]  * Restarting with stat
+2025-11-03 00:31:15,358 [WARNING]  * Debugger is active!
+2025-11-03 00:31:15,364 [INFO]  * Debugger PIN: 647-333-060
+2025-11-03 00:31:19,940 [WARNING] 404: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-11-03 00:31:19,941 [INFO] 127.0.0.1 - - [03/Nov/2025 00:31:19] "[33mGET /characters/characters?page=1&per_page=5 HTTP/1.1[0m" 404 -
+2025-11-03 00:32:49,789 [INFO] 127.0.0.1 - - [03/Nov/2025 00:32:49] "GET /characters?page=1&per_page=5 HTTP/1.1" 200 -
+2025-11-03 00:32:55,677 [INFO] 127.0.0.1 - - [03/Nov/2025 00:32:55] "GET /characters?page=1&per_page=10 HTTP/1.1" 200 -
+2025-11-03 00:33:22,061 [INFO] 127.0.0.1 - - [03/Nov/2025 00:33:22] "GET /characters HTTP/1.1" 200 -
+2025-11-03 00:39:52,076 [INFO] 127.0.0.1 - - [03/Nov/2025 00:39:52] "GET /characters/search?first_name=Ross HTTP/1.1" 200 -
+2025-11-03 02:30:35,389 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-03 02:30:35,389 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-03 02:30:35,396 [INFO]  * Restarting with stat
+2025-11-03 02:30:36,479 [WARNING]  * Debugger is active!
+2025-11-03 02:30:36,485 [INFO]  * Debugger PIN: 647-333-060
+2025-11-03 02:30:44,961 [INFO] 127.0.0.1 - - [03/Nov/2025 02:30:44] "GET /characters?page=3 HTTP/1.1" 200 -
+2025-11-03 02:30:52,266 [INFO] 127.0.0.1 - - [03/Nov/2025 02:30:52] "GET /characters?page=1&per_page=10 HTTP/1.1" 200 -
+2025-11-03 02:31:10,714 [INFO] 127.0.0.1 - - [03/Nov/2025 02:31:10] "GET /characters?page=3 HTTP/1.1" 200 -
+2025-11-03 02:31:20,859 [INFO] 127.0.0.1 - - [03/Nov/2025 02:31:20] "GET /characters?page=1 HTTP/1.1" 200 -
+2025-11-03 02:31:30,731 [INFO] 127.0.0.1 - - [03/Nov/2025 02:31:30] "GET /characters?page=2 HTTP/1.1" 200 -
+2025-11-03 20:00:56,005 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-03 20:00:56,005 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-03 20:00:56,011 [INFO]  * Restarting with stat
+2025-11-03 20:00:57,104 [WARNING]  * Debugger is active!
+2025-11-03 20:00:57,110 [INFO]  * Debugger PIN: 647-333-060
+2025-11-03 20:01:01,555 [INFO] 127.0.0.1 - - [03/Nov/2025 20:01:01] "GET / HTTP/1.1" 200 -
+2025-11-03 20:02:48,397 [INFO] 127.0.0.1 - - [03/Nov/2025 20:02:48] "GET /characters?page=1&per_page=10 HTTP/1.1" 200 -
+2025-11-03 20:04:37,733 [INFO] 127.0.0.1 - - [03/Nov/2025 20:04:37] "GET /characters/search?first_name=phoebe HTTP/1.1" 200 -
+2025-11-03 20:05:17,687 [INFO] 127.0.0.1 - - [03/Nov/2025 20:05:17] "[31m[1mGET /characters/search?last_name=Geller HTTP/1.1[0m" 400 -
+2025-11-03 20:06:58,568 [INFO] 127.0.0.1 - - [03/Nov/2025 20:06:58] "[31m[1mGET /characters/3 HTTP/1.1[0m" 405 -
+2025-11-03 20:07:37,620 [INFO] 127.0.0.1 - - [03/Nov/2025 20:07:37] "GET /characters?page=1&per_page=10 HTTP/1.1" 200 -
+2025-11-03 20:08:05,491 [INFO] 127.0.0.1 - - [03/Nov/2025 20:08:05] "[31m[1mGET /characters/search?last_name=Geller HTTP/1.1[0m" 400 -
+2025-11-03 20:11:47,684 [INFO] Updated character id=2 with {'city': 'Moscow'}
+2025-11-03 20:11:47,686 [INFO] 127.0.0.1 - - [03/Nov/2025 20:11:47] "PUT /characters/2 HTTP/1.1" 200 -
+2025-11-03 20:12:10,888 [INFO] 127.0.0.1 - - [03/Nov/2025 20:12:10] "GET /characters/search?first_name=Ross HTTP/1.1" 200 -
+2025-11-03 20:14:43,648 [INFO] 127.0.0.1 - - [03/Nov/2025 20:14:43] "GET /characters HTTP/1.1" 200 -
+2025-11-03 20:15:29,939 [INFO] 127.0.0.1 - - [03/Nov/2025 20:15:29] "GET /characters?page=1&per_page=10 HTTP/1.1" 200 -
+2025-11-03 20:15:38,605 [INFO] 127.0.0.1 - - [03/Nov/2025 20:15:38] "GET /characters?page=1&per_page=2 HTTP/1.1" 200 -
+2025-11-03 20:15:58,164 [INFO] 127.0.0.1 - - [03/Nov/2025 20:15:58] "GET /characters?page=1&per_page=2 HTTP/1.1" 200 -
+2025-11-03 20:17:15,910 [INFO] 127.0.0.1 - - [03/Nov/2025 20:17:15] "GET /characters?page=1&per_page=10 HTTP/1.1" 200 -
+2025-11-03 20:44:41,958 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-03 20:44:41,959 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-03 20:44:41,962 [INFO]  * Restarting with stat
+2025-11-03 20:44:43,077 [WARNING]  * Debugger is active!
+2025-11-03 20:44:43,083 [INFO]  * Debugger PIN: 647-333-060
+2025-11-03 20:44:56,921 [INFO] 127.0.0.1 - - [03/Nov/2025 20:44:56] "GET /characters HTTP/1.1" 200 -
+2025-11-03 20:45:03,118 [INFO] 127.0.0.1 - - [03/Nov/2025 20:45:03] "GET / HTTP/1.1" 200 -
+2025-11-03 20:45:26,822 [INFO] 127.0.0.1 - - [03/Nov/2025 20:45:26] "GET /characters HTTP/1.1" 200 -
+2025-11-03 20:45:58,571 [INFO] 127.0.0.1 - - [03/Nov/2025 20:45:58] "GET / HTTP/1.1" 200 -
+2025-11-03 20:47:22,443 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-03 20:47:22,444 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-03 20:47:22,446 [INFO]  * Restarting with stat
+2025-11-03 20:47:23,565 [WARNING]  * Debugger is active!
+2025-11-03 20:47:23,572 [INFO]  * Debugger PIN: 647-333-060
+2025-11-03 20:47:34,296 [INFO] 127.0.0.1 - - [03/Nov/2025 20:47:34] "GET / HTTP/1.1" 200 -
+2025-11-03 20:47:51,800 [INFO] 127.0.0.1 - - [03/Nov/2025 20:47:51] "GET /characters?page=1&per_page=10 HTTP/1.1" 200 -
+2025-11-03 20:48:44,051 [INFO] 127.0.0.1 - - [03/Nov/2025 20:48:44] "GET /characters/search?first_name=Geller HTTP/1.1" 200 -
+2025-11-03 20:49:09,559 [INFO] 127.0.0.1 - - [03/Nov/2025 20:49:09] "GET /characters/search?first_name=Ross HTTP/1.1" 200 -
+2025-11-03 20:50:51,870 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-03 20:50:51,870 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-03 20:50:51,872 [INFO]  * Restarting with stat
+2025-11-03 20:50:52,973 [WARNING]  * Debugger is active!
+2025-11-03 20:50:52,980 [INFO]  * Debugger PIN: 647-333-060
+2025-11-03 20:51:04,353 [INFO] 127.0.0.1 - - [03/Nov/2025 20:51:04] "GET / HTTP/1.1" 200 -
+2025-11-03 20:51:17,326 [INFO] 127.0.0.1 - - [03/Nov/2025 20:51:17] "GET /characters?page=1&per_page=10 HTTP/1.1" 200 -
+2025-11-03 20:51:52,682 [INFO] 127.0.0.1 - - [03/Nov/2025 20:51:52] "GET /characters/search?first_name=Ross HTTP/1.1" 200 -
+2025-11-03 20:52:26,832 [INFO] Updated character id=2 with {'city': 'Madrid'}
+2025-11-03 20:52:26,834 [INFO] 127.0.0.1 - - [03/Nov/2025 20:52:26] "PUT /characters/2 HTTP/1.1" 200 -
+2025-11-03 20:52:34,064 [INFO] 127.0.0.1 - - [03/Nov/2025 20:52:34] "GET /characters/search?first_name=Ross HTTP/1.1" 200 -
+2025-11-03 20:52:54,956 [INFO] Deleted character id=2
+2025-11-03 20:52:54,957 [INFO] 127.0.0.1 - - [03/Nov/2025 20:52:54] "[35m[1mDELETE /characters/2 HTTP/1.1[0m" 204 -
+2025-11-03 20:53:04,187 [INFO] 127.0.0.1 - - [03/Nov/2025 20:53:04] "GET /characters/search?first_name=Ross HTTP/1.1" 200 -
+2025-11-03 20:53:21,346 [WARNING] Delete failed. id=999 not found
+2025-11-03 20:53:21,346 [INFO] 127.0.0.1 - - [03/Nov/2025 20:53:21] "[33mDELETE /characters/999 HTTP/1.1[0m" 404 -
+2025-11-03 20:53:45,923 [INFO] 127.0.0.1 - - [03/Nov/2025 20:53:45] "GET /characters?page=1&per_page=10 HTTP/1.1" 200 -
+2025-11-03 20:53:53,706 [INFO] 127.0.0.1 - - [03/Nov/2025 20:53:53] "GET /characters?page=0 HTTP/1.1" 200 -
+2025-11-03 20:59:40,241 [INFO]  * Detected change in 'C:\\Users\\mataz\\OneDrive\\Escritorio\\friends_api\\app.py', reloading
+2025-11-03 20:59:40,365 [INFO]  * Restarting with stat
+2025-11-03 20:59:41,454 [WARNING]  * Debugger is active!
+2025-11-03 20:59:41,458 [INFO]  * Debugger PIN: 647-333-060
+2025-11-03 20:59:42,200 [ERROR] Invalid pagination request: page=0, per_page=10
+2025-11-03 20:59:42,201 [INFO] 127.0.0.1 - - [03/Nov/2025 20:59:42] "[31m[1mGET /characters?page=0 HTTP/1.1[0m" 400 -
+2025-11-03 21:00:15,143 [INFO] 127.0.0.1 - - [03/Nov/2025 21:00:15] "GET /characters?page=1&per_page=10 HTTP/1.1" 200 -
+2025-11-03 21:00:19,721 [INFO] 127.0.0.1 - - [03/Nov/2025 21:00:19] "GET /characters?page=1&per_page=0 HTTP/1.1" 200 -
+2025-11-03 21:00:25,913 [INFO] 127.0.0.1 - - [03/Nov/2025 21:00:25] "GET /characters?page=1&per_page=000 HTTP/1.1" 200 -
+2025-11-03 21:01:41,353 [ERROR] Invalid pagination request: page=0, per_page=10
+2025-11-03 21:01:41,354 [INFO] 127.0.0.1 - - [03/Nov/2025 21:01:41] "[31m[1mGET /characters?page=%200 HTTP/1.1[0m" 400 -
+2025-11-03 21:02:12,238 [ERROR] Invalid pagination request: page=0, per_page=10
+2025-11-03 21:02:12,239 [INFO] 127.0.0.1 - - [03/Nov/2025 21:02:12] "[31m[1mGET /characters?page=0 HTTP/1.1[0m" 400 -
+2025-11-04 00:42:18,546 [ERROR] Invalid pagination request: page=0, per_page=10
+2025-11-04 00:42:18,547 [INFO] 127.0.0.1 - - [04/Nov/2025 00:42:18] "[31m[1mGET /characters?page=0 HTTP/1.1[0m" 400 -
+2025-11-04 00:42:22,484 [WARNING] 404: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-11-04 00:42:22,485 [INFO] 127.0.0.1 - - [04/Nov/2025 00:42:22] "[33mGET /does-not-exist HTTP/1.1[0m" 404 -
+2025-11-04 00:43:00,686 [ERROR] Invalid pagination request: page=0, per_page=10
+2025-11-04 00:43:00,686 [INFO] 127.0.0.1 - - [04/Nov/2025 00:43:00] "[31m[1mGET /characters?page=0 HTTP/1.1[0m" 400 -
+2025-11-04 00:43:26,548 [WARNING] 404: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-11-04 00:43:26,548 [INFO] 127.0.0.1 - - [04/Nov/2025 00:43:26] "[33mGET /force400 HTTP/1.1[0m" 404 -
+2025-11-04 00:46:19,658 [INFO] 127.0.0.1 - - [04/Nov/2025 00:46:19] "[31m[1mGET /characters/search HTTP/1.1[0m" 400 -
+2025-11-04 01:06:43,725 [INFO] Updated character id=1 with {'city': 'Madrid'}
+2025-11-04 01:06:43,729 [INFO] 127.0.0.1 - - [04/Nov/2025 01:06:43] "PUT /characters/1 HTTP/1.1" 200 -
+2025-11-04 01:06:57,163 [INFO] Deleted character id=1
+2025-11-04 01:06:57,164 [INFO] 127.0.0.1 - - [04/Nov/2025 01:06:57] "[35m[1mDELETE /characters/1 HTTP/1.1[0m" 204 -
